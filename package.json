@@ -1,0 +1,58 @@
+{
+  "name": "@fluritheme/cookie-jar",
+  "version": "1.0.0",
+  "description": "Cookie consent banner for any website that plays fair: Accept and Reject are equally easy, nothing is pre-ticked, choices are remembered and can be changed from a little cookie button. Blocks marked scripts until consent and updates Google Consent Mode v2. A jar fills up with cookies when visitors say yes. Zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "František Gejdoš",
+    "url": "https://fluri.xyz/founder/",
+    "email": "fluritheme@gmail.com"
+  },
+  "homepage": "https://fluri.xyz/cookie-jar/",
+  "keywords": [
+    "cookie-consent",
+    "cookie-banner",
+    "consent",
+    "gdpr",
+    "cookies",
+    "consent-mode",
+    "google-consent-mode",
+    "cookie-notice",
+    "privacy",
+    "eprivacy",
+    "banner",
+    "website-effects",
+    "fluri"
+  ],
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./global": "./dist/cookie-jar.global.js",
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "unpkg": "./dist/cookie-jar.global.js",
+  "jsdelivr": "./dist/cookie-jar.global.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fluritheme/cookie-jar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fluritheme/cookie-jar/issues"
+  }
+}
